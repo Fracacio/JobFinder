@@ -15,5 +15,7 @@ public class JobMatch {
     @JoinColumn(name = "resume_id", nullable = false)
     private Resume resume;
 
-
+    @ManyToOne
+    @JoinColumn(name = "job_id", nullable = false)
+    private Job job;
 }
